@@ -53,7 +53,7 @@
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <!-- Kafka Bridge -->
     <!-- 2.14.0 aligned with Kuestenlogik.Surgewave.Testing (main repo) — avoids the NU1109 downgrade. -->
-    <PackageVersion Include="Confluent.Kafka" Version="2.15.0" />
+    <PackageVersion Include="Confluent.Kafka" Version="2.16.0" />
     <!-- Connectors: Databases -->
     <PackageVersion Include="MySqlConnector" Version="2.6.2" />
     <PackageVersion Include="MySqlCdc" Version="4.0.1" />
