@@ -73,7 +73,7 @@
     <PackageVersion Include="CassandraCSharpDriver" Version="3.23.0" />
     <PackageVersion Include="TigerBeetle" Version="0.17.9" />
     <PackageVersion Include="InfluxDB.Client" Version="5.1.0" />
-    <PackageVersion Include="Neo4j.Driver" Version="6.3.0" />
+    <PackageVersion Include="Neo4j.Driver" Version="6.5.1" />
     <PackageVersion Include="GraphQL.Client" Version="6.1.0" />
     <PackageVersion Include="GraphQL.Client.Serializer.SystemTextJson" Version="6.1.0" />
     <!-- HOLDBACK: 5.2.2 marks RecurringComponent.RecurrenceRules
