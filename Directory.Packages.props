@@ -79,7 +79,7 @@
     <!-- HOLDBACK: 5.2.2 marks RecurringComponent.RecurrenceRules
          as deprecated (= build error). Migration to RecurrenceRule
          (singular) in a separate PR. -->
-    <PackageVersion Include="Ical.Net" Version="5.2.3" />
+    <PackageVersion Include="Ical.Net" Version="5.2.4" />
     <PackageVersion Include="LibGit2Sharp" Version="0.32.0" />
     <PackageVersion Include="SSH.NET" Version="2026.0.1" />
     <PackageVersion Include="MailKit" Version="4.17.0" />
