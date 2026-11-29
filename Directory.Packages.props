@@ -68,7 +68,7 @@
     <PackageVersion Include="MongoDB.Driver" Version="3.14.1" />
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.1.1" />
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.13" />
-    <PackageVersion Include="Oracle.ManagedDataAccess.Core" Version="23.26.300" />
+    <PackageVersion Include="Oracle.ManagedDataAccess.Core" Version="23.26.401" />
     <PackageVersion Include="Snowflake.Data" Version="6.0.0" />
     <PackageVersion Include="CassandraCSharpDriver" Version="3.23.0" />
     <PackageVersion Include="TigerBeetle" Version="0.17.9" />
