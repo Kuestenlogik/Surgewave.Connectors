@@ -117,7 +117,7 @@
     <PackageVersion Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
     <PackageVersion Include="Microsoft.Azure.Cosmos" Version="3.64.0" />
     <PackageVersion Include="Azure.Data.Tables" Version="12.13.0" />
-    <PackageVersion Include="Azure.Storage.Queues" Version="12.27.1" />
+    <PackageVersion Include="Azure.Storage.Queues" Version="12.28.2" />
     <!-- Team Messaging -->
     <PackageVersion Include="SlackNet" Version="0.20.0" />
     <PackageVersion Include="Microsoft.Graph" Version="6.9.0" />
