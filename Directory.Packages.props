@@ -13,7 +13,7 @@
     <PackageVersion Include="Microsoft.OpenApi" Version="3.10.2" />
 
     <!-- Surgewave Core (from local or CI NuGet feed) -->
-    <PackageVersion Include="Kuestenlogik.Surgewave.Plugins" Version="0.5.0" />
+    <PackageVersion Include="Kuestenlogik.Surgewave.Plugins" Version="0.6.0" />
     <PackageVersion Include="Kuestenlogik.Surgewave.Connect" Version="0.6.0" />
     <PackageVersion Include="Kuestenlogik.Surgewave.Client" Version="0.6.0" />
     <PackageVersion Include="Kuestenlogik.Surgewave.Testing" Version="0.6.0" />
@@ -31,12 +31,12 @@
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <!-- Logging -->
     <PackageVersion Include="Microsoft.Extensions.Logging" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.13" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.14" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.13" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.14" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.14" />
+    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.14" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.14" />
     <PackageVersion Include="Microsoft.Extensions.Http" Version="10.0.13" />
     <!-- Transitive security overrides:
          - System.Security.Cryptography.Xml 8.0.2 → GHSA-37gx-xxp4-5rgx / GHSA-w3x6-4m5h-cxqf; 10.0.8 → GHSA-8q5v-6pqq-x66h among others (ZeroMQ connector).
@@ -163,7 +163,7 @@
     <PackageVersion Include="Anthropic" Version="12.42.0" />
     <PackageVersion Include="Google.Cloud.AIPlatform.V1" Version="3.78.0" />
     <PackageVersion Include="Google.Cloud.Language.V1" Version="3.8.0" />
-    <PackageVersion Include="OllamaSharp" Version="5.4.30" />
+    <PackageVersion Include="OllamaSharp" Version="5.5.2" />
     <PackageVersion Include="Qdrant.Client" Version="1.19.0" />
     <!-- Scripting -->
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="5.9.0" />
