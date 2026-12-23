@@ -14,7 +14,7 @@ public sealed class DeepLSinkTask : SinkTask
 {
     private static readonly JsonSerializerOptions SerializerOptions = new() { PropertyNamingPolicy = JsonNamingPolicy.CamelCase };
 
-    private Translator? _translator;
+    private DeepLClient? _translator;
     private string _mode = DeepLConnectorConfig.ModeTranslate;
     private string _inputField = DeepLConnectorConfig.DefaultInputField;
     private string _outputField = DeepLConnectorConfig.DefaultOutputField;
@@ -43,13 +43,13 @@ public sealed class DeepLSinkTask : SinkTask
         var apiKey = config[DeepLConnectorConfig.ApiKeyConfig];
 
         // Configure translator options
-        var options = new TranslatorOptions();
+        var options = new DeepLClientOptions();
         if (config.TryGetValue(DeepLConnectorConfig.ServerUrlConfig, out var serverUrl) && !string.IsNullOrWhiteSpace(serverUrl))
         {
             options.ServerUrl = serverUrl;
         }
 
-        _translator = new Translator(apiKey, options);
+        _translator = new DeepLClient(apiKey, options);
 
         if (config.TryGetValue(DeepLConnectorConfig.ModeConfig, out var mode))
             _mode = mode;
@@ -193,7 +193,7 @@ public sealed class DeepLSinkTask : SinkTask
         // Set glossary if provided
         if (!string.IsNullOrWhiteSpace(_glossaryId))
         {
-            options.GlossaryId = _glossaryId;
+            options.Glossary = _glossaryId;
         }
 
         // Set tag handling if provided
